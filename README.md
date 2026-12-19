@@ -1,4 +1,4 @@
-# MERN Stack URL Shortener — Complete AI made Project Guide
+# MERN Stack URL Shortener — Complete AI made Project
 
 A practical, logic-first development roadmap for building a production-ready **URL Shortener** using the MERN stack. Designed specifically to stand out on a **fresher developer's resume**, this guide focuses on _why_ things work, _how_ to solve real-world engineering problems, and _step-by-step logic_ rather than dumping copy-paste code.
 
